@@ -8,3 +8,7 @@ Backend REST API untuk sistem pelaporan dan pemantauan infrastruktur kampus berb
    ```bash
    git clone [https://github.com/](https://github.com/)<username-github>/lapor-in-api.git
    cd lapor-in-api
+
+## Tim Pengembang (Kelompok 8)
+
+- **Khoirunisa** — Service Layer, Validasi Form Request, & Complaint Resource (`feature/complaint-service`)
